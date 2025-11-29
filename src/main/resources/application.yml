@@ -1,0 +1,13 @@
+server:
+  port: 8082
+spring:
+  application:
+    name: plan-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/plan_service
+    username: pourya
+    password: 12345
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
